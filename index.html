@@ -2,23 +2,175 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Video to MP3 Converter</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #172033;
+      background: #f5f7ff;
+    }
+
+    header {
+      padding: 24px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: bold;
+      color: #5146e5;
+    }
+
+    .hero {
+      padding: 80px 8% 100px;
+      text-align: center;
+      background: linear-gradient(135deg, #5146e5, #8b5cf6);
+      color: white;
+    }
+
+    .hero h1 {
+      margin: 0 auto 20px;
+      max-width: 700px;
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.05;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 19px;
+      line-height: 1.6;
+      opacity: .9;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      background: white;
+      color: #5146e5;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1050px;
+      margin: -45px auto 70px;
+      padding: 0 20px;
+      position: relative;
+    }
+
+    .card {
+      padding: 28px;
+      border-radius: 20px;
+      background: white;
+      box-shadow: 0 12px 35px rgba(40, 45, 100, .12);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #5146e5;
+      font-size: 21px;
+    }
+
+    .card p {
+      line-height: 1.6;
+      color: #596174;
+    }
+
+    .support {
+      max-width: 700px;
+      margin: 0 auto 80px;
+      padding: 40px 25px;
+      text-align: center;
+    }
+
+    .support h2 {
+      font-size: 30px;
+    }
+
+    .support a {
+      color: #5146e5;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: #788096;
+      border-top: 1px solid #e1e5f0;
+    }
+
+    @media (max-width: 700px) {
+      .features {
+        grid-template-columns: 1fr;
+        margin-top: -30px;
+      }
+
+      .hero {
+        padding-top: 55px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>Video to MP3 Converter</h1>
-  <p>Convert your videos to MP3 audio quickly and easily.</p>
+  <header>
+    <div class="brand">Decibel Labs</div>
+    <span>Video to MP3 Converter</span>
+  </header>
 
-  <h2>Support</h2>
-  <p>
-    If you have any questions or problems, please contact us at:
-    <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">
-      YOUR_SUPPORT_EMAIL@example.com
-    </a>
-  </p>
+  <main>
+    <section class="hero">
+      <h1>Turn your videos into audio, effortlessly.</h1>
+      <p>
+        Video to MP3 Converter helps you extract audio from videos quickly,
+        simply, and conveniently.
+      </p>
+      <a class="button" href="mailto:decibellabs.app@gmail.com">
+        Contact Support
+      </a>
+    </section>
 
-  <p>
-    <a href="app-ads.txt">app-ads.txt</a>
-  </p>
+    <section class="features">
+      <div class="card">
+        <h2>Fast Conversion</h2>
+        <p>Convert your video files to audio with a simple and efficient workflow.</p>
+      </div>
+
+      <div class="card">
+        <h2>Easy to Use</h2>
+        <p>A clean interface designed to make audio extraction straightforward.</p>
+      </div>
+
+      <div class="card">
+        <h2>Useful Tools</h2>
+        <p>Convert, trim, merge, compress, and manage your media files in one app.</p>
+      </div>
+    </section>
+
+    <section class="support">
+      <h2>Need help?</h2>
+      <p>
+        If you have any questions or encounter a problem, please contact us at
+        <a href="mailto:decibellabs.app@gmail.com">
+          decibellabs.app@gmail.com
+        </a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Decibel Labs. All rights reserved.
+  </footer>
 </body>
 </html>
